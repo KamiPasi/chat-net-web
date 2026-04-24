@@ -1,0 +1,7 @@
+.select-compress-model {
+  width: min(100%, 360px);
+
+  @media screen and (max-width: 600px) {
+    width: 100%;
+  }
+}
